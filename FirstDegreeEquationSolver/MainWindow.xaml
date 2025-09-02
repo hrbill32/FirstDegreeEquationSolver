@@ -1,0 +1,38 @@
+﻿<Window x:Class="FirstDegreeEquationSolver.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FirstDegreeEquationSolver"
+        mc:Ignorable="d"
+        Title="First Degree Equation Solver" WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize" SizeToContent="WidthAndHeight" Loaded="Window_Loaded">
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Margin="20">
+        <StackPanel Orientation="Horizontal">
+            <StackPanel>
+                <TextBox x:Name="FirstNumeratorTextBox" Width="100" HorizontalContentAlignment="Center"/>
+                <StackPanel Background="Black" Height="2" Width="120"/>
+                <TextBox x:Name="FirstDenominatorTextBox" Width="100" HorizontalContentAlignment="Center"/>
+            </StackPanel>
+            <Label FontSize="20">
+                x +
+            </Label>
+            <StackPanel>
+                <TextBox x:Name="SecondNumeratorTextBox" Width="100" HorizontalContentAlignment="Center"/>
+                <StackPanel Background="Black" Height="2" Width="120"/>
+                <TextBox x:Name="SecondDenominatorTextBox" Width="100" HorizontalContentAlignment="Center"/>
+            </StackPanel>
+            <Label FontSize="20">
+                = 0
+            </Label>
+        </StackPanel>
+        <Button x:Name="SolveButton" Width="70" HorizontalAlignment="Center" Margin="0,20,0,0" Click="SolveButton_Click">
+            Solve
+        </Button>
+        <StackPanel x:Name="ResultStackPanel" Orientation="Horizontal" Margin="0,20,0,0" Visibility="Hidden">
+            <Label x:Name="ResultLabel">
+                Result:
+            </Label>
+            <TextBox x:Name="ResultTextBox" VerticalContentAlignment="Center" Width="250" IsReadOnly="True"/>
+        </StackPanel>
+    </StackPanel>
+</Window>
